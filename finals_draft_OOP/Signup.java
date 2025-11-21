@@ -70,7 +70,7 @@ public class Signup {
 
         int len = password.length();
         if (len < MINpassword || len > MAXpassword) {
-            System.out.println("Your password must be 8–20 characters in length.");
+            System.out.println("Your password must be 8 - 20 characters in length.");
             return false;
         }
 
@@ -146,3 +146,4 @@ public class Signup {
             System.out.println("Registration failed.");
     }
 }
+
